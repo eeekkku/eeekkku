@@ -1,6 +1,6 @@
 # Hi, I'm Yerkezhan Yergeshbay! ⋆.𐙚 ̊
 
-### Software Engineering Student | Aspiring Software Developer
+### Aspiring Software Developer
 
 𓏲ּ𝄢 I'm interested in software development, object-oriented programming,
 and building practical applications.
