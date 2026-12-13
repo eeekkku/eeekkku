@@ -1,4 +1,4 @@
-# Hi, I'm Yerkezhan Yergeshbay!⋆.𐙚 ̊
+# Hi, I'm Yerkezhan Yergeshbay! ⋆.𐙚 ̊
 
 ### Software Engineering Student | Aspiring Software Developer
 
@@ -8,12 +8,12 @@ and building practical applications.
 ## About Me
 
 - ✿ Software Engineering student at Astana IT University
-- ♯ Working with Java and web technologies
+- ♯  Working with Java and web technologies
 - ꨄ︎ Exploring backend development
-- ᛝ Building academic and personal projects
+- ᛝ  Building academic and personal projects
 - ⚚ Based in Astana, Kazakhstan
 
-## Tech Stack ──── ୨୧ ────
+## Tech Stack ˖᯽ ݁˖
 
 ### Programming Languages
 
@@ -44,7 +44,7 @@ and building practical applications.
 | [Vehicle Management System](https://github.com/eeekkku/assignment2-vehicle-system) | Vehicle modeling using OOP principles | Java |
 | [Student Management System](https://github.com/eeekkku/assignment1-student-management) | Student records and academic performance management | Java |
 
-## Contact Me  ──── ୨୧ ────
+## Contact Me ˖᯽ ݁˖
 
 [![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:nokano0@mail.ru)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/eeekkku)
