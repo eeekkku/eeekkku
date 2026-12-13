@@ -44,6 +44,7 @@ and building practical applications.
 | [Vehicle Management System](https://github.com/eeekkku/assignment2-vehicle-system) | Vehicle modeling using OOP principles | Java |
 | [Student Management System](https://github.com/eeekkku/assignment1-student-management) | Student records and academic performance management | Java |
 | [TravelGo](https://github.com/eeekkku/travelgo-website) | Responsive multi-page travel agency website ([Live Demo](https://eeekkku.github.io/travelgo-website/)) | HTML, CSS, JavaScript, Bootstrap, jQuery |
+| [StarMap](https://github.com/eeekkku/starmap-habit-tracker) | Gamified habit tracker with constellation progression, focus timers and rewards ([Live Demo](https://eeekkku.github.io/starmap-habit-tracker/)) | JavaScript, Bootstrap, jQuery, Chart.js, localStorage |
 
 ## Contact Me ˖᯽ ݁˖
 
