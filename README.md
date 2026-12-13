@@ -43,6 +43,7 @@ and building practical applications.
 | [Cinema Management System](https://github.com/eeekkku/assignment4-cinema-milestone2) | Cinema management application with layered architecture | Java, PostgreSQL, JDBC |
 | [Vehicle Management System](https://github.com/eeekkku/assignment2-vehicle-system) | Vehicle modeling using OOP principles | Java |
 | [Student Management System](https://github.com/eeekkku/assignment1-student-management) | Student records and academic performance management | Java |
+| [TravelGo](https://github.com/eeekkku/travelgo-website) | Responsive multi-page travel agency website ([Live Demo](https://eeekkku.github.io/travelgo-website/)) | HTML, CSS, JavaScript, Bootstrap, jQuery |
 
 ## Contact Me ˖᯽ ݁˖
 
